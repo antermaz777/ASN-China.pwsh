@@ -1,9 +1,9 @@
 {
   "metadata": {
     "source_url": "https://bgp.he.net/country/CN",
-    "last_updated_utc": "2026-12-10 14:56:58",
+    "last_updated_utc": "2026-12-11 15:58:07",
     "script_info": "PowerShell Core script based on https://github.com/gftv13879/ASN-China.pwsh",
-    "entry_count": 5266
+    "entry_count": 5267
   },
   "asns": [
     {
@@ -167,16 +167,16 @@
       "asn_name": "Shuangyu Communications Technology Co., Limited"
     },
     {
-      "asn_number": 55996,
-      "asn_name": "CYPRESS TELECOM (CHINA) LIMITED"
-    },
-    {
       "asn_number": 55990,
       "asn_name": "Huawei Cloud Service data center"
     },
     {
       "asn_number": 4811,
       "asn_name": "China Telecom (Group)"
+    },
+    {
+      "asn_number": 55996,
+      "asn_name": "CYPRESS TELECOM (CHINA) LIMITED"
     },
     {
       "asn_number": 137718,
@@ -249,10 +249,6 @@
     {
       "asn_number": 24489,
       "asn_name": "Trans-Eurasia Information Network (TEIN2) - North"
-    },
-    {
-      "asn_number": 201674,
-      "asn_name": "Wen ZhangYu"
     },
     {
       "asn_number": 154648,
@@ -359,8 +355,16 @@
       "asn_name": "AS Number for CHINANET jiangsu province backbone"
     },
     {
+      "asn_number": 219289,
+      "asn_name": "Jiang Songyang"
+    },
+    {
       "asn_number": 210352,
       "asn_name": "Yijia Xu"
+    },
+    {
+      "asn_number": 201674,
+      "asn_name": "Wen ZhangYu"
     },
     {
       "asn_number": 17622,
@@ -443,10 +447,6 @@
       "asn_name": "Pacnet Business Solutions LTD"
     },
     {
-      "asn_number": 219289,
-      "asn_name": "Jiang Songyang"
-    },
-    {
       "asn_number": 204211,
       "asn_name": "Hangzhou Yingyun Network Technology Co., Ltd."
     },
@@ -461,10 +461,6 @@
     {
       "asn_number": 140726,
       "asn_name": "UNICOM AnHui province network"
-    },
-    {
-      "asn_number": 139874,
-      "asn_name": "Wu'an Chihong Network Technology Co., Ltd."
     },
     {
       "asn_number": 139721,
@@ -575,10 +571,6 @@
       "asn_name": "SXBCTV ,Internet Service Provider,"
     },
     {
-      "asn_number": 219300,
-      "asn_name": "Yan Xiangdong"
-    },
-    {
       "asn_number": 219210,
       "asn_name": "ZiMo Wang"
     },
@@ -613,10 +605,6 @@
     {
       "asn_number": 151300,
       "asn_name": "APNIC ASN block"
-    },
-    {
-      "asn_number": 146814,
-      "asn_name": "Hong Kong University of Science and Technology, Dongchung Town,"
     },
     {
       "asn_number": 142433,
@@ -887,6 +875,10 @@
       "asn_name": "6/F, No.3 Huatian Road, New Technology Industry Area"
     },
     {
+      "asn_number": 219300,
+      "asn_name": "Yan Xiangdong"
+    },
+    {
       "asn_number": 218668,
       "asn_name": "XU YINUO"
     },
@@ -917,10 +909,6 @@
     {
       "asn_number": 202335,
       "asn_name": "Zhanrui Tian"
-    },
-    {
-      "asn_number": 199310,
-      "asn_name": "XIN BING XIAN"
     },
     {
       "asn_number": 18239,
@@ -987,6 +975,10 @@
       "asn_name": "Hubei Feixun Network Co., Ltd"
     },
     {
+      "asn_number": 146814,
+      "asn_name": "Hong Kong University of Science and Technology, Dongchung Town,"
+    },
+    {
       "asn_number": 146812,
       "asn_name": "Deutsche Bank (China) Co., Ltd. Shanghai Branch"
     },
@@ -1025,6 +1017,10 @@
     {
       "asn_number": 140061,
       "asn_name": "Qinghai Telecom"
+    },
+    {
+      "asn_number": 139874,
+      "asn_name": "Wu'an Chihong Network Technology Co., Ltd."
     },
     {
       "asn_number": 139203,
@@ -1113,10 +1109,6 @@
     {
       "asn_number": 131578,
       "asn_name": "Beijing Foreign Studies University"
-    },
-    {
-      "asn_number": 131539,
-      "asn_name": "Ningbo Zhuo Zhi Innovation Network Technology Co., Ltd"
     },
     {
       "asn_number": 131516,
@@ -1891,6 +1883,10 @@
       "asn_name": "Wal-mart (China) Investment Co., Ltd."
     },
     {
+      "asn_number": 131539,
+      "asn_name": "Ningbo Zhuo Zhi Innovation Network Technology Co., Ltd"
+    },
+    {
       "asn_number": 131536,
       "asn_name": "Shanghai Great Wall Broadband Network Service Co., Ltd."
     },
@@ -2337,6 +2333,10 @@
     {
       "asn_number": 203236,
       "asn_name": "Mingyang Shen"
+    },
+    {
+      "asn_number": 199310,
+      "asn_name": "XIN BING XIAN"
     },
     {
       "asn_number": 198588,
@@ -3053,6 +3053,10 @@
     {
       "asn_number": 217907,
       "asn_name": "Yijia Cheng"
+    },
+    {
+      "asn_number": 217849,
+      "asn_name": "Kun Ze LU"
     },
     {
       "asn_number": 216299,
