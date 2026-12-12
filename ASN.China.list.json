@@ -1,9 +1,9 @@
 {
   "metadata": {
     "source_url": "https://bgp.he.net/country/CN",
-    "last_updated_utc": "2026-12-11 15:58:07",
+    "last_updated_utc": "2026-12-12 15:13:50",
     "script_info": "PowerShell Core script based on https://github.com/gftv13879/ASN-China.pwsh",
-    "entry_count": 5267
+    "entry_count": 5269
   },
   "asns": [
     {
@@ -51,20 +51,16 @@
       "asn_name": "China Unicom Beijing Province Network"
     },
     {
-      "asn_number": 213605,
-      "asn_name": "Liu HaoRan"
-    },
-    {
       "asn_number": 139799,
       "asn_name": "Beijing Dajia Internet Information Technology Co., Ltd."
     },
     {
-      "asn_number": 133865,
-      "asn_name": "Beijing IQIYI Science & Technology Co., Ltd."
-    },
-    {
       "asn_number": 4847,
       "asn_name": "China Networks Inter-Exchange"
+    },
+    {
+      "asn_number": 133865,
+      "asn_name": "Beijing IQIYI Science & Technology Co., Ltd."
     },
     {
       "asn_number": 9808,
@@ -147,12 +143,16 @@
       "asn_name": "BILIBILI HK LIMITED"
     },
     {
-      "asn_number": 45090,
-      "asn_name": "Shenzhen Tencent Computer Systems Company Limited"
-    },
-    {
       "asn_number": 44421,
       "asn_name": "Yifu Yu"
+    },
+    {
+      "asn_number": 213605,
+      "asn_name": "Liu HaoRan"
+    },
+    {
+      "asn_number": 45090,
+      "asn_name": "Shenzhen Tencent Computer Systems Company Limited"
     },
     {
       "asn_number": 24490,
@@ -187,12 +187,12 @@
       "asn_name": "Beijing Baidu Netcom Science and Technology Co., Ltd."
     },
     {
-      "asn_number": 58466,
-      "asn_name": "CHINANET Guangdong province network"
-    },
-    {
       "asn_number": 209294,
       "asn_name": "Fan Zhang"
+    },
+    {
+      "asn_number": 58466,
+      "asn_name": "CHINANET Guangdong province network"
     },
     {
       "asn_number": 59045,
@@ -239,16 +239,16 @@
       "asn_name": "CHINANET Guangdong province Shenzhen MAN network"
     },
     {
-      "asn_number": 56041,
-      "asn_name": "China Mobile communications corporation"
-    },
-    {
       "asn_number": 45079,
       "asn_name": "GDS CHANGAN SERVICES Ltd."
     },
     {
       "asn_number": 24489,
       "asn_name": "Trans-Eurasia Information Network (TEIN2) - North"
+    },
+    {
+      "asn_number": 218985,
+      "asn_name": "YU WANG"
     },
     {
       "asn_number": 154648,
@@ -269,6 +269,10 @@
     {
       "asn_number": 58461,
       "asn_name": "China Telecom HangZhou IDC"
+    },
+    {
+      "asn_number": 56041,
+      "asn_name": "China Mobile communications corporation"
     },
     {
       "asn_number": 55966,
@@ -353,10 +357,6 @@
     {
       "asn_number": 23650,
       "asn_name": "AS Number for CHINANET jiangsu province backbone"
-    },
-    {
-      "asn_number": 219289,
-      "asn_name": "Jiang Songyang"
     },
     {
       "asn_number": 210352,
@@ -447,6 +447,10 @@
       "asn_name": "Pacnet Business Solutions LTD"
     },
     {
+      "asn_number": 219289,
+      "asn_name": "Jiang Songyang"
+    },
+    {
       "asn_number": 204211,
       "asn_name": "Hangzhou Yingyun Network Technology Co., Ltd."
     },
@@ -481,6 +485,10 @@
     {
       "asn_number": 136180,
       "asn_name": "Beijing Tiantexin Tech. Co., Ltd."
+    },
+    {
+      "asn_number": 133475,
+      "asn_name": "New York University ASN"
     },
     {
       "asn_number": 131574,
@@ -665,10 +673,6 @@
     {
       "asn_number": 133478,
       "asn_name": "Tencent Cloud Computing (Beijing) Co., Ltd"
-    },
-    {
-      "asn_number": 133475,
-      "asn_name": "New York University ASN"
     },
     {
       "asn_number": 131486,
@@ -947,6 +951,10 @@
       "asn_name": "Hunan Moming Network Technology Co., Ltd."
     },
     {
+      "asn_number": 155102,
+      "asn_name": "Argsment Limited"
+    },
+    {
       "asn_number": 153725,
       "asn_name": "Tenonet (Hangzhou) Co Ltd"
     },
@@ -1109,6 +1117,10 @@
     {
       "asn_number": 131578,
       "asn_name": "Beijing Foreign Studies University"
+    },
+    {
+      "asn_number": 131539,
+      "asn_name": "Ningbo Zhuo Zhi Innovation Network Technology Co., Ltd"
     },
     {
       "asn_number": 131516,
@@ -1331,10 +1343,6 @@
       "asn_name": "Shenzhen Information and Network Center"
     },
     {
-      "asn_number": 218985,
-      "asn_name": "YU WANG"
-    },
-    {
       "asn_number": 218834,
       "asn_name": "Kaixiang Nie"
     },
@@ -1379,6 +1387,10 @@
       "asn_name": "HaoRan Liu"
     },
     {
+      "asn_number": 199310,
+      "asn_name": "XIN BING XIAN"
+    },
+    {
       "asn_number": 18245,
       "asn_name": "CNNIC"
     },
@@ -1397,10 +1409,6 @@
     {
       "asn_number": 17633,
       "asn_name": "ASN for Shandong Provincial Net of CT"
-    },
-    {
-      "asn_number": 155102,
-      "asn_name": "Argsment Limited"
     },
     {
       "asn_number": 154402,
@@ -1883,10 +1891,6 @@
       "asn_name": "Wal-mart (China) Investment Co., Ltd."
     },
     {
-      "asn_number": 131539,
-      "asn_name": "Ningbo Zhuo Zhi Innovation Network Technology Co., Ltd"
-    },
-    {
       "asn_number": 131536,
       "asn_name": "Shanghai Great Wall Broadband Network Service Co., Ltd."
     },
@@ -2139,6 +2143,10 @@
       "asn_name": "Foshan Tongyuan Intelligent Technology Co., Ltd"
     },
     {
+      "asn_number": 38371,
+      "asn_name": "APNIC ASN block"
+    },
+    {
       "asn_number": 38364,
       "asn_name": "RM 1706,Block A,Ocean Express,No.66"
     },
@@ -2335,10 +2343,6 @@
       "asn_name": "Mingyang Shen"
     },
     {
-      "asn_number": 199310,
-      "asn_name": "XIN BING XIAN"
-    },
-    {
       "asn_number": 198588,
       "asn_name": "Hangzhou Tungsten Cloud Technology Co., Ltd."
     },
@@ -2369,6 +2373,10 @@
     {
       "asn_number": 17430,
       "asn_name": "5F Greatwall Bldg., A38 Xueyuan Road Haidian District,Beijing"
+    },
+    {
+      "asn_number": 155000,
+      "asn_name": "APNIC ASN block"
     },
     {
       "asn_number": 154315,
