@@ -1,9 +1,9 @@
 {
   "metadata": {
     "source_url": "https://bgp.he.net/country/CN",
-    "last_updated_utc": "2026-12-12 15:13:50",
+    "last_updated_utc": "2026-12-14 15:04:58",
     "script_info": "PowerShell Core script based on https://github.com/gftv13879/ASN-China.pwsh",
-    "entry_count": 5269
+    "entry_count": 5270
   },
   "asns": [
     {
@@ -55,12 +55,12 @@
       "asn_name": "Beijing Dajia Internet Information Technology Co., Ltd."
     },
     {
-      "asn_number": 4847,
-      "asn_name": "China Networks Inter-Exchange"
-    },
-    {
       "asn_number": 133865,
       "asn_name": "Beijing IQIYI Science & Technology Co., Ltd."
+    },
+    {
+      "asn_number": 4847,
+      "asn_name": "China Networks Inter-Exchange"
     },
     {
       "asn_number": 9808,
@@ -91,20 +91,20 @@
       "asn_name": "Zhejiang Aiyun Network Technology Co Ltd"
     },
     {
-      "asn_number": 56040,
-      "asn_name": "China Mobile communications corporation"
-    },
-    {
       "asn_number": 202782,
       "asn_name": "Yaoheng Digital (Shanghai) Technology Co., Ltd."
     },
     {
-      "asn_number": 7497,
-      "asn_name": "Computer Network Information Center of Chinese Academy of Sciences (CNIC-CAS)"
+      "asn_number": 56040,
+      "asn_name": "China Mobile communications corporation"
     },
     {
       "asn_number": 146788,
       "asn_name": "China Broadcasting Network Co., Ltd"
+    },
+    {
+      "asn_number": 7497,
+      "asn_name": "Computer Network Information Center of Chinese Academy of Sciences (CNIC-CAS)"
     },
     {
       "asn_number": 135426,
@@ -163,10 +163,6 @@
       "asn_name": "IDC, China Telecommunications Corporation"
     },
     {
-      "asn_number": 137995,
-      "asn_name": "Shuangyu Communications Technology Co., Limited"
-    },
-    {
       "asn_number": 55990,
       "asn_name": "Huawei Cloud Service data center"
     },
@@ -175,28 +171,28 @@
       "asn_name": "China Telecom (Group)"
     },
     {
-      "asn_number": 55996,
-      "asn_name": "CYPRESS TELECOM (CHINA) LIMITED"
+      "asn_number": 137995,
+      "asn_name": "Shuangyu Communications Technology Co., Limited"
     },
     {
       "asn_number": 137718,
       "asn_name": "Beijing Volcano Engine Technology Co., Ltd."
     },
     {
-      "asn_number": 38365,
-      "asn_name": "Beijing Baidu Netcom Science and Technology Co., Ltd."
+      "asn_number": 55996,
+      "asn_name": "CYPRESS TELECOM (CHINA) LIMITED"
     },
     {
-      "asn_number": 209294,
-      "asn_name": "Fan Zhang"
+      "asn_number": 38365,
+      "asn_name": "Beijing Baidu Netcom Science and Technology Co., Ltd."
     },
     {
       "asn_number": 58466,
       "asn_name": "CHINANET Guangdong province network"
     },
     {
-      "asn_number": 59045,
-      "asn_name": "Guangzhou navigation information technology co., LTD"
+      "asn_number": 209294,
+      "asn_name": "Fan Zhang"
     },
     {
       "asn_number": 56046,
@@ -209,6 +205,10 @@
     {
       "asn_number": 10212,
       "asn_name": "China Enterprise ICT Solutions Limited"
+    },
+    {
+      "asn_number": 59045,
+      "asn_name": "Guangzhou navigation information technology co., LTD"
     },
     {
       "asn_number": 24138,
@@ -343,10 +343,6 @@
       "asn_name": "China Internet Network Infomation Center"
     },
     {
-      "asn_number": 24133,
-      "asn_name": "21vianet(China) Inc."
-    },
-    {
       "asn_number": 23848,
       "asn_name": "Shenzhen Ping An Communication Technology Co.,Ltd"
     },
@@ -357,6 +353,10 @@
     {
       "asn_number": 23650,
       "asn_name": "AS Number for CHINANET jiangsu province backbone"
+    },
+    {
+      "asn_number": 219289,
+      "asn_name": "Jiang Songyang"
     },
     {
       "asn_number": 210352,
@@ -447,8 +447,8 @@
       "asn_name": "Pacnet Business Solutions LTD"
     },
     {
-      "asn_number": 219289,
-      "asn_name": "Jiang Songyang"
+      "asn_number": 24133,
+      "asn_name": "21vianet(China) Inc."
     },
     {
       "asn_number": 204211,
@@ -883,10 +883,6 @@
       "asn_name": "Yan Xiangdong"
     },
     {
-      "asn_number": 218668,
-      "asn_name": "XU YINUO"
-    },
-    {
       "asn_number": 214899,
       "asn_name": "Ye Liliang"
     },
@@ -1119,10 +1115,6 @@
       "asn_name": "Beijing Foreign Studies University"
     },
     {
-      "asn_number": 131539,
-      "asn_name": "Ningbo Zhuo Zhi Innovation Network Technology Co., Ltd"
-    },
-    {
       "asn_number": 131516,
       "asn_name": "Jinhua Weian InfoTech Co., Ltd"
     },
@@ -1347,16 +1339,16 @@
       "asn_name": "Kaixiang Nie"
     },
     {
+      "asn_number": 218668,
+      "asn_name": "XU YINUO"
+    },
+    {
       "asn_number": 218515,
       "asn_name": "Shenfeng Chen"
     },
     {
       "asn_number": 216224,
       "asn_name": "Tianjin Tianzhan Technology Co., Ltd."
-    },
-    {
-      "asn_number": 215786,
-      "asn_name": "Peng Wang"
     },
     {
       "asn_number": 215502,
@@ -1385,10 +1377,6 @@
     {
       "asn_number": 201944,
       "asn_name": "HaoRan Liu"
-    },
-    {
-      "asn_number": 199310,
-      "asn_name": "XIN BING XIAN"
     },
     {
       "asn_number": 18245,
@@ -1445,6 +1433,10 @@
     {
       "asn_number": 151490,
       "asn_name": "GaonIT"
+    },
+    {
+      "asn_number": 151331,
+      "asn_name": "Sora You"
     },
     {
       "asn_number": 151263,
@@ -1891,6 +1883,10 @@
       "asn_name": "Wal-mart (China) Investment Co., Ltd."
     },
     {
+      "asn_number": 131539,
+      "asn_name": "Ningbo Zhuo Zhi Innovation Network Technology Co., Ltd"
+    },
+    {
       "asn_number": 131536,
       "asn_name": "Shanghai Great Wall Broadband Network Service Co., Ltd."
     },
@@ -2287,6 +2283,10 @@
       "asn_name": "KING HEI KWOK"
     },
     {
+      "asn_number": 215786,
+      "asn_name": "Peng Wang"
+    },
+    {
       "asn_number": 214439,
       "asn_name": "Zhuhai Xiyun Cloud Technology Co., Ltd."
     },
@@ -2341,6 +2341,10 @@
     {
       "asn_number": 203236,
       "asn_name": "Mingyang Shen"
+    },
+    {
+      "asn_number": 199310,
+      "asn_name": "XIN BING XIAN"
     },
     {
       "asn_number": 198588,
@@ -3163,6 +3167,10 @@
       "asn_name": "Liu Zhen"
     },
     {
+      "asn_number": 213878,
+      "asn_name": "ZhengYong CHEN"
+    },
+    {
       "asn_number": 213782,
       "asn_name": "Chang Xin"
     },
@@ -3765,10 +3773,6 @@
     {
       "asn_number": 151418,
       "asn_name": "Zhang Junkai"
-    },
-    {
-      "asn_number": 151331,
-      "asn_name": "Sora You"
     },
     {
       "asn_number": 151276,
