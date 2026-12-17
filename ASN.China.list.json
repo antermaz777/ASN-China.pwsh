@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source_url": "https://bgp.he.net/country/CN",
-    "last_updated_utc": "2026-12-16 11:59:33",
+    "last_updated_utc": "2026-12-17 06:48:11",
     "script_info": "PowerShell Core script based on https://github.com/gftv13879/ASN-China.pwsh",
     "entry_count": 5270
   },
@@ -43,12 +43,12 @@
       "asn_name": "China Telecom Next Generation Carrier Network"
     },
     {
-      "asn_number": 209650,
-      "asn_name": "Wu Zhiyuan"
-    },
-    {
       "asn_number": 4808,
       "asn_name": "China Unicom Beijing Province Network"
+    },
+    {
+      "asn_number": 209650,
+      "asn_name": "Wu Zhiyuan"
     },
     {
       "asn_number": 139799,
@@ -227,8 +227,8 @@
       "asn_name": "CHINANET SiChuan Telecom Internet Data Center"
     },
     {
-      "asn_number": 212532,
-      "asn_name": "XIAO YANG WEN RUI"
+      "asn_number": 218985,
+      "asn_name": "YU WANG"
     },
     {
       "asn_number": 212237,
@@ -245,6 +245,14 @@
     {
       "asn_number": 24489,
       "asn_name": "Trans-Eurasia Information Network (TEIN2) - North"
+    },
+    {
+      "asn_number": 23911,
+      "asn_name": "China Next Generation Internet Beijing IX"
+    },
+    {
+      "asn_number": 212532,
+      "asn_name": "XIAO YANG WEN RUI"
     },
     {
       "asn_number": 154648,
@@ -275,20 +283,8 @@
       "asn_name": "Post Savings Bank of China Tower A, No.3"
     },
     {
-      "asn_number": 38345,
-      "asn_name": "Internet Domain Name System Beijing Engineering Resrarch Center Ltd."
-    },
-    {
       "asn_number": 24444,
       "asn_name": "Shandong Mobile Communication Company Limited"
-    },
-    {
-      "asn_number": 23911,
-      "asn_name": "China Next Generation Internet Beijing IX"
-    },
-    {
-      "asn_number": 218985,
-      "asn_name": "YU WANG"
     },
     {
       "asn_number": 17623,
@@ -329,6 +325,10 @@
     {
       "asn_number": 55992,
       "asn_name": "Beijing Qihu Technology Company Limited"
+    },
+    {
+      "asn_number": 38345,
+      "asn_name": "Internet Domain Name System Beijing Engineering Resrarch Center Ltd."
     },
     {
       "asn_number": 24413,
@@ -453,10 +453,6 @@
     {
       "asn_number": 204211,
       "asn_name": "Hangzhou Yingyun Network Technology Co., Ltd."
-    },
-    {
-      "asn_number": 152672,
-      "asn_name": "Aiyun (HK) Network"
     },
     {
       "asn_number": 151397,
@@ -603,6 +599,10 @@
       "asn_name": "BEIJING GEHUA CATV NETWORK CO.LTD"
     },
     {
+      "asn_number": 152672,
+      "asn_name": "Aiyun (HK) Network"
+    },
+    {
       "asn_number": 151313,
       "asn_name": "Pacific Insurance Technology Co., Ltd"
     },
@@ -625,10 +625,6 @@
     {
       "asn_number": 138950,
       "asn_name": "Jiangsu Wuxi International IDC network"
-    },
-    {
-      "asn_number": 138538,
-      "asn_name": "VPSOR-GLOBAL"
     },
     {
       "asn_number": 138421,
@@ -859,10 +855,6 @@
       "asn_name": "Freecomm Corporation"
     },
     {
-      "asn_number": 24149,
-      "asn_name": "Internet Domain Name System Beijing Engineering Resrarch Center Ltd."
-    },
-    {
       "asn_number": 24147,
       "asn_name": "BEIJING CBD TELECOM CO,.LTD"
     },
@@ -897,10 +889,6 @@
     {
       "asn_number": 213625,
       "asn_name": "Xuluo Chen"
-    },
-    {
-      "asn_number": 211575,
-      "asn_name": "Rui Feng"
     },
     {
       "asn_number": 209306,
@@ -957,6 +945,10 @@
     {
       "asn_number": 153725,
       "asn_name": "Tenonet (Hangzhou) Co Ltd"
+    },
+    {
+      "asn_number": 153376,
+      "asn_name": "Jilin Province Brick Business Service Limited"
     },
     {
       "asn_number": 152092,
@@ -1049,6 +1041,10 @@
     {
       "asn_number": 139080,
       "asn_name": "The Internet Data Center of Sichuan Mobile Communication Company Limited"
+    },
+    {
+      "asn_number": 138538,
+      "asn_name": "VPSOR-GLOBAL"
     },
     {
       "asn_number": 138371,
@@ -1327,6 +1323,10 @@
       "asn_name": "CERNET2 IX at Southeast University"
     },
     {
+      "asn_number": 24149,
+      "asn_name": "Internet Domain Name System Beijing Engineering Resrarch Center Ltd."
+    },
+    {
       "asn_number": 24143,
       "asn_name": "Qingdao Cable TV Network Center"
     },
@@ -1361,6 +1361,10 @@
     {
       "asn_number": 214933,
       "asn_name": "Bingxin Liu"
+    },
+    {
+      "asn_number": 211575,
+      "asn_name": "Rui Feng"
     },
     {
       "asn_number": 210041,
@@ -1413,10 +1417,6 @@
     {
       "asn_number": 153726,
       "asn_name": "Shanghai Huiduan Technology Co., LTD."
-    },
-    {
-      "asn_number": 153376,
-      "asn_name": "Jilin Province Brick Business Service Limited"
     },
     {
       "asn_number": 152920,
@@ -1881,10 +1881,6 @@
     {
       "asn_number": 131558,
       "asn_name": "Wal-mart (China) Investment Co., Ltd."
-    },
-    {
-      "asn_number": 131539,
-      "asn_name": "Ningbo Zhuo Zhi Innovation Network Technology Co., Ltd"
     },
     {
       "asn_number": 131536,
@@ -2845,6 +2841,10 @@
     {
       "asn_number": 131541,
       "asn_name": "APNIC 32-bit ASN block"
+    },
+    {
+      "asn_number": 131539,
+      "asn_name": "Ningbo Zhuo Zhi Innovation Network Technology Co., Ltd"
     },
     {
       "asn_number": 131524,
