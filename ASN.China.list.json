@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source_url": "https://bgp.he.net/country/CN",
-    "last_updated_utc": "2026-12-18 06:04:23",
+    "last_updated_utc": "2026-12-19 05:51:25",
     "script_info": "PowerShell Core script based on https://github.com/gftv13879/ASN-China.pwsh",
     "entry_count": 5273
   },
@@ -131,12 +131,12 @@
       "asn_name": "China Netcom Backbone"
     },
     {
-      "asn_number": 37963,
-      "asn_name": "Hangzhou Alibaba Advertising Co.,Ltd."
+      "asn_number": 44421,
+      "asn_name": "Yifu Yu"
     },
     {
-      "asn_number": 213605,
-      "asn_name": "Haoran Liu"
+      "asn_number": 37963,
+      "asn_name": "Hangzhou Alibaba Advertising Co.,Ltd."
     },
     {
       "asn_number": 140633,
@@ -147,12 +147,8 @@
       "asn_name": "Shenzhen Tencent Computer Systems Company Limited"
     },
     {
-      "asn_number": 44421,
-      "asn_name": "Yifu Yu"
-    },
-    {
-      "asn_number": 146834,
-      "asn_name": "SiChuan XunYou Network Technologe Limit, co"
+      "asn_number": 213605,
+      "asn_name": "Haoran Liu"
     },
     {
       "asn_number": 24490,
@@ -163,16 +159,20 @@
       "asn_name": "IDC, China Telecommunications Corporation"
     },
     {
-      "asn_number": 55990,
-      "asn_name": "Huawei Cloud Service data center"
-    },
-    {
       "asn_number": 137995,
       "asn_name": "Shuangyu Communications Technology Co., Limited"
     },
     {
+      "asn_number": 55990,
+      "asn_name": "Huawei Cloud Service data center"
+    },
+    {
       "asn_number": 4811,
       "asn_name": "China Telecom (Group)"
+    },
+    {
+      "asn_number": 146834,
+      "asn_name": "SiChuan XunYou Network Technologe Limit, co"
     },
     {
       "asn_number": 55996,
@@ -191,12 +191,12 @@
       "asn_name": "Beijing Baidu Netcom Science and Technology Co., Ltd."
     },
     {
-      "asn_number": 209294,
-      "asn_name": "Fan Zhang"
-    },
-    {
       "asn_number": 58466,
       "asn_name": "CHINANET Guangdong province network"
+    },
+    {
+      "asn_number": 209294,
+      "asn_name": "Fan Zhang"
     },
     {
       "asn_number": 59045,
@@ -317,6 +317,10 @@
     {
       "asn_number": 139138,
       "asn_name": "Gopay Information Technology Co.,Ltd"
+    },
+    {
+      "asn_number": 133478,
+      "asn_name": "Tencent Cloud Computing (Beijing) Co., Ltd"
     },
     {
       "asn_number": 59078,
@@ -631,6 +635,10 @@
       "asn_name": "APNIC ASN block"
     },
     {
+      "asn_number": 146814,
+      "asn_name": "Hong Kong University of Science and Technology, Dongchung Town,"
+    },
+    {
       "asn_number": 142433,
       "asn_name": "DATAWAVE GLOBAL LLC"
     },
@@ -685,10 +693,6 @@
     {
       "asn_number": 134756,
       "asn_name": "CHINANET Nanjing Jishan IDC network"
-    },
-    {
-      "asn_number": 133478,
-      "asn_name": "Tencent Cloud Computing (Beijing) Co., Ltd"
     },
     {
       "asn_number": 9939,
@@ -759,6 +763,10 @@
       "asn_name": "LENOVO (BEIJING) Co.ltd"
     },
     {
+      "asn_number": 59077,
+      "asn_name": "Shanghai UCloud Information Technology Company Limited"
+    },
+    {
       "asn_number": 59073,
       "asn_name": "Bank of China Limited"
     },
@@ -809,6 +817,10 @@
     {
       "asn_number": 55956,
       "asn_name": "Magna Automotive Technology and Service(Shanghai)Co.,Ltd"
+    },
+    {
+      "asn_number": 51928,
+      "asn_name": "SHIZHE XU"
     },
     {
       "asn_number": 4859,
@@ -967,6 +979,10 @@
       "asn_name": "The New Development Bank"
     },
     {
+      "asn_number": 149511,
+      "asn_name": "Yamu Technologies Co., Ltd."
+    },
+    {
       "asn_number": 148981,
       "asn_name": "China Telecom"
     },
@@ -977,10 +993,6 @@
     {
       "asn_number": 146817,
       "asn_name": "Hubei Feixun Network Co., Ltd"
-    },
-    {
-      "asn_number": 146814,
-      "asn_name": "Hong Kong University of Science and Technology, Dongchung Town,"
     },
     {
       "asn_number": 146812,
@@ -1179,10 +1191,6 @@
       "asn_name": "China Novartis Institutes for Bio-Medical Research Co., Ltd."
     },
     {
-      "asn_number": 59077,
-      "asn_name": "Shanghai UCloud Information Technology Company Limited"
-    },
-    {
       "asn_number": 59049,
       "asn_name": "Wal-mart (China) Investment Co., Ltd."
     },
@@ -1257,10 +1265,6 @@
     {
       "asn_number": 55971,
       "asn_name": "Chinese Academy of Social Sciences"
-    },
-    {
-      "asn_number": 51928,
-      "asn_name": "SHIZHE XU"
     },
     {
       "asn_number": 4835,
@@ -1431,10 +1435,6 @@
       "asn_name": "China Telecom"
     },
     {
-      "asn_number": 151490,
-      "asn_name": "GaonIT"
-    },
-    {
       "asn_number": 151331,
       "asn_name": "Sora You"
     },
@@ -1473,10 +1473,6 @@
     {
       "asn_number": 149837,
       "asn_name": "China Telecom"
-    },
-    {
-      "asn_number": 149511,
-      "asn_name": "Yamu Technologies Co., Ltd."
     },
     {
       "asn_number": 149304,
@@ -1605,10 +1601,6 @@
     {
       "asn_number": 139201,
       "asn_name": "Jiangxi Jiujiang IDC"
-    },
-    {
-      "asn_number": 139184,
-      "asn_name": "China Central Depository & Clearing Co., Ltd."
     },
     {
       "asn_number": 139183,
@@ -2415,6 +2407,10 @@
       "asn_name": "Chen Xinyu"
     },
     {
+      "asn_number": 151490,
+      "asn_name": "GaonIT"
+    },
+    {
       "asn_number": 151464,
       "asn_name": "Shanghai Luogu Network Technology Co., Ltd."
     },
@@ -2649,6 +2645,10 @@
     {
       "asn_number": 139189,
       "asn_name": "Beijing Yu Jia Heng Tong Communications and Information Co., Ltd."
+    },
+    {
+      "asn_number": 139184,
+      "asn_name": "China Central Depository & Clearing Co., Ltd."
     },
     {
       "asn_number": 139180,
