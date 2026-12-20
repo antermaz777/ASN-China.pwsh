@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source_url": "https://bgp.he.net/country/CN",
-    "last_updated_utc": "2026-12-19 05:51:25",
+    "last_updated_utc": "2026-12-20 05:48:27",
     "script_info": "PowerShell Core script based on https://github.com/gftv13879/ASN-China.pwsh",
     "entry_count": 5273
   },
@@ -219,6 +219,10 @@
       "asn_name": "China TieTong Telecommunications Corporation"
     },
     {
+      "asn_number": 218985,
+      "asn_name": "YU WANG"
+    },
+    {
       "asn_number": 136958,
       "asn_name": "China Unicom Guangdong IP network"
     },
@@ -229,10 +233,6 @@
     {
       "asn_number": 24489,
       "asn_name": "Trans-Eurasia Information Network (TEIN2) - North"
-    },
-    {
-      "asn_number": 218985,
-      "asn_name": "YU WANG"
     },
     {
       "asn_number": 212237,
@@ -265,6 +265,10 @@
     {
       "asn_number": 137735,
       "asn_name": "China Construction Bank"
+    },
+    {
+      "asn_number": 133478,
+      "asn_name": "Tencent Cloud Computing (Beijing) Co., Ltd"
     },
     {
       "asn_number": 9814,
@@ -319,10 +323,6 @@
       "asn_name": "Gopay Information Technology Co.,Ltd"
     },
     {
-      "asn_number": 133478,
-      "asn_name": "Tencent Cloud Computing (Beijing) Co., Ltd"
-    },
-    {
       "asn_number": 59078,
       "asn_name": "Yunify Technologies Inc."
     },
@@ -375,6 +375,10 @@
       "asn_name": "Yijia Xu"
     },
     {
+      "asn_number": 204211,
+      "asn_name": "Hangzhou Yingyun Network Technology Co., Ltd."
+    },
+    {
       "asn_number": 201674,
       "asn_name": "Wen ZhangYu"
     },
@@ -401,10 +405,6 @@
     {
       "asn_number": 134773,
       "asn_name": "CHINANET Guangdong province Guangzhou MAN network"
-    },
-    {
-      "asn_number": 133219,
-      "asn_name": "NewMedia Express Pte Ltd"
     },
     {
       "asn_number": 131486,
@@ -467,10 +467,6 @@
       "asn_name": "Pacnet Business Solutions LTD"
     },
     {
-      "asn_number": 204211,
-      "asn_name": "Hangzhou Yingyun Network Technology Co., Ltd."
-    },
-    {
       "asn_number": 152672,
       "asn_name": "Aiyun (HK) Network"
     },
@@ -499,6 +495,10 @@
       "asn_name": "New York University ASN"
     },
     {
+      "asn_number": 133219,
+      "asn_name": "NewMedia Express Pte Ltd"
+    },
+    {
       "asn_number": 131574,
       "asn_name": "Beijing Haiyu Technology Co. Ltd.."
     },
@@ -517,6 +517,10 @@
     {
       "asn_number": 59083,
       "asn_name": "Shanghai Kuanhui Tech. Co.,ltd"
+    },
+    {
+      "asn_number": 59077,
+      "asn_name": "Shanghai UCloud Information Technology Company Limited"
     },
     {
       "asn_number": 59067,
@@ -633,10 +637,6 @@
     {
       "asn_number": 151300,
       "asn_name": "APNIC ASN block"
-    },
-    {
-      "asn_number": 146814,
-      "asn_name": "Hong Kong University of Science and Technology, Dongchung Town,"
     },
     {
       "asn_number": 142433,
@@ -761,10 +761,6 @@
     {
       "asn_number": 63548,
       "asn_name": "LENOVO (BEIJING) Co.ltd"
-    },
-    {
-      "asn_number": 59077,
-      "asn_name": "Shanghai UCloud Information Technology Company Limited"
     },
     {
       "asn_number": 59073,
@@ -903,6 +899,10 @@
       "asn_name": "XU YINUO"
     },
     {
+      "asn_number": 215502,
+      "asn_name": "Xing Qingyu"
+    },
+    {
       "asn_number": 214899,
       "asn_name": "Ye Liliang"
     },
@@ -993,6 +993,10 @@
     {
       "asn_number": 146817,
       "asn_name": "Hubei Feixun Network Co., Ltd"
+    },
+    {
+      "asn_number": 146814,
+      "asn_name": "Hong Kong University of Science and Technology, Dongchung Town,"
     },
     {
       "asn_number": 146812,
@@ -1353,10 +1357,6 @@
     {
       "asn_number": 215786,
       "asn_name": "Peng Wang"
-    },
-    {
-      "asn_number": 215502,
-      "asn_name": "Xing Qingyu"
     },
     {
       "asn_number": 214933,
