@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source_url": "https://bgp.he.net/country/CN",
-    "last_updated_utc": "2026-12-20 05:48:27",
+    "last_updated_utc": "2026-12-21 06:41:18",
     "script_info": "PowerShell Core script based on https://github.com/gftv13879/ASN-China.pwsh",
     "entry_count": 5273
   },
@@ -131,12 +131,12 @@
       "asn_name": "China Netcom Backbone"
     },
     {
-      "asn_number": 44421,
-      "asn_name": "Yifu Yu"
-    },
-    {
       "asn_number": 37963,
       "asn_name": "Hangzhou Alibaba Advertising Co.,Ltd."
+    },
+    {
+      "asn_number": 213605,
+      "asn_name": "Haoran Liu"
     },
     {
       "asn_number": 140633,
@@ -147,8 +147,8 @@
       "asn_name": "Shenzhen Tencent Computer Systems Company Limited"
     },
     {
-      "asn_number": 213605,
-      "asn_name": "Haoran Liu"
+      "asn_number": 44421,
+      "asn_name": "Yifu Yu"
     },
     {
       "asn_number": 24490,
@@ -167,16 +167,16 @@
       "asn_name": "Huawei Cloud Service data center"
     },
     {
+      "asn_number": 55996,
+      "asn_name": "CYPRESS TELECOM (CHINA) LIMITED"
+    },
+    {
       "asn_number": 4811,
       "asn_name": "China Telecom (Group)"
     },
     {
       "asn_number": 146834,
       "asn_name": "SiChuan XunYou Network Technologe Limit, co"
-    },
-    {
-      "asn_number": 55996,
-      "asn_name": "CYPRESS TELECOM (CHINA) LIMITED"
     },
     {
       "asn_number": 137718,
@@ -191,12 +191,12 @@
       "asn_name": "Beijing Baidu Netcom Science and Technology Co., Ltd."
     },
     {
-      "asn_number": 58466,
-      "asn_name": "CHINANET Guangdong province network"
-    },
-    {
       "asn_number": 209294,
       "asn_name": "Fan Zhang"
+    },
+    {
+      "asn_number": 58466,
+      "asn_name": "CHINANET Guangdong province network"
     },
     {
       "asn_number": 59045,
@@ -423,10 +423,6 @@
       "asn_name": "Abitcool(China) Inc."
     },
     {
-      "asn_number": 63641,
-      "asn_name": "Mega Vantage Information Consulting Co., Ltd."
-    },
-    {
       "asn_number": 63631,
       "asn_name": "Guangdong Cloudbase Technology Co., Ltd."
     },
@@ -467,6 +463,10 @@
       "asn_name": "Pacnet Business Solutions LTD"
     },
     {
+      "asn_number": 218668,
+      "asn_name": "XU YINUO"
+    },
+    {
       "asn_number": 152672,
       "asn_name": "Aiyun (HK) Network"
     },
@@ -487,6 +487,10 @@
       "asn_name": "APNIC ASN block"
     },
     {
+      "asn_number": 136250,
+      "asn_name": "ZhongShanShi QiYi HuDong WangLuoKeJi Ltd"
+    },
+    {
       "asn_number": 136180,
       "asn_name": "Beijing Tiantexin Tech. Co., Ltd."
     },
@@ -505,6 +509,10 @@
     {
       "asn_number": 63701,
       "asn_name": "Jishi Media Co ., Ltd."
+    },
+    {
+      "asn_number": 63641,
+      "asn_name": "Mega Vantage Information Consulting Co., Ltd."
     },
     {
       "asn_number": 63629,
@@ -669,10 +677,6 @@
     {
       "asn_number": 137702,
       "asn_name": "Nanjing, Jiangsu Province, P.R.China."
-    },
-    {
-      "asn_number": 136250,
-      "asn_name": "ZhongShanShi QiYi HuDong WangLuoKeJi Ltd"
     },
     {
       "asn_number": 136198,
@@ -895,14 +899,6 @@
       "asn_name": "Yan Xiangdong"
     },
     {
-      "asn_number": 218668,
-      "asn_name": "XU YINUO"
-    },
-    {
-      "asn_number": 215502,
-      "asn_name": "Xing Qingyu"
-    },
-    {
       "asn_number": 214899,
       "asn_name": "Ye Liliang"
     },
@@ -913,6 +909,10 @@
     {
       "asn_number": 213625,
       "asn_name": "Xuluo Chen"
+    },
+    {
+      "asn_number": 211575,
+      "asn_name": "Rui Feng"
     },
     {
       "asn_number": 209306,
@@ -961,10 +961,6 @@
     {
       "asn_number": 153725,
       "asn_name": "Tenonet (Hangzhou) Co Ltd"
-    },
-    {
-      "asn_number": 153376,
-      "asn_name": "Jilin Province Brick Business Service Limited"
     },
     {
       "asn_number": 152092,
@@ -1359,12 +1355,12 @@
       "asn_name": "Peng Wang"
     },
     {
-      "asn_number": 214933,
-      "asn_name": "Bingxin Liu"
+      "asn_number": 215502,
+      "asn_name": "Xing Qingyu"
     },
     {
-      "asn_number": 211575,
-      "asn_name": "Rui Feng"
+      "asn_number": 214933,
+      "asn_name": "Bingxin Liu"
     },
     {
       "asn_number": 210041,
@@ -1421,6 +1417,10 @@
     {
       "asn_number": 153726,
       "asn_name": "Shanghai Huiduan Technology Co., LTD."
+    },
+    {
+      "asn_number": 153376,
+      "asn_name": "Jilin Province Brick Business Service Limited"
     },
     {
       "asn_number": 152920,
@@ -3488,7 +3488,7 @@
     },
     {
       "asn_number": 198078,
-      "asn_name": "Hangzhou Silicon-based Agile Technology Limited"
+      "asn_name": ""
     },
     {
       "asn_number": 198025,
