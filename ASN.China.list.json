@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source_url": "https://bgp.he.net/country/CN",
-    "last_updated_utc": "2026-12-21 06:41:18",
+    "last_updated_utc": "2026-12-22 07:12:42",
     "script_info": "PowerShell Core script based on https://github.com/gftv13879/ASN-China.pwsh",
     "entry_count": 5273
   },
@@ -135,20 +135,20 @@
       "asn_name": "Hangzhou Alibaba Advertising Co.,Ltd."
     },
     {
-      "asn_number": 213605,
-      "asn_name": "Haoran Liu"
-    },
-    {
-      "asn_number": 140633,
-      "asn_name": "BILIBILI HK LIMITED"
-    },
-    {
       "asn_number": 45090,
       "asn_name": "Shenzhen Tencent Computer Systems Company Limited"
     },
     {
       "asn_number": 44421,
       "asn_name": "Yifu Yu"
+    },
+    {
+      "asn_number": 213605,
+      "asn_name": "Haoran Liu"
+    },
+    {
+      "asn_number": 140633,
+      "asn_name": "BILIBILI HK LIMITED"
     },
     {
       "asn_number": 24490,
@@ -191,12 +191,12 @@
       "asn_name": "Beijing Baidu Netcom Science and Technology Co., Ltd."
     },
     {
-      "asn_number": 209294,
-      "asn_name": "Fan Zhang"
-    },
-    {
       "asn_number": 58466,
       "asn_name": "CHINANET Guangdong province network"
+    },
+    {
+      "asn_number": 209294,
+      "asn_name": "Fan Zhang"
     },
     {
       "asn_number": 59045,
@@ -219,10 +219,6 @@
       "asn_name": "China TieTong Telecommunications Corporation"
     },
     {
-      "asn_number": 218985,
-      "asn_name": "YU WANG"
-    },
-    {
       "asn_number": 136958,
       "asn_name": "China Unicom Guangdong IP network"
     },
@@ -233,6 +229,10 @@
     {
       "asn_number": 24489,
       "asn_name": "Trans-Eurasia Information Network (TEIN2) - North"
+    },
+    {
+      "asn_number": 218985,
+      "asn_name": "YU WANG"
     },
     {
       "asn_number": 212237,
@@ -261,6 +261,10 @@
     {
       "asn_number": 154648,
       "asn_name": "TermRat Network Limited"
+    },
+    {
+      "asn_number": 139138,
+      "asn_name": "Gopay Information Technology Co.,Ltd"
     },
     {
       "asn_number": 137735,
@@ -317,10 +321,6 @@
     {
       "asn_number": 17428,
       "asn_name": "21Vianet.Co.,Ltd"
-    },
-    {
-      "asn_number": 139138,
-      "asn_name": "Gopay Information Technology Co.,Ltd"
     },
     {
       "asn_number": 59078,
@@ -463,10 +463,6 @@
       "asn_name": "Pacnet Business Solutions LTD"
     },
     {
-      "asn_number": 218668,
-      "asn_name": "XU YINUO"
-    },
-    {
       "asn_number": 152672,
       "asn_name": "Aiyun (HK) Network"
     },
@@ -485,10 +481,6 @@
     {
       "asn_number": 137746,
       "asn_name": "APNIC ASN block"
-    },
-    {
-      "asn_number": 136250,
-      "asn_name": "ZhongShanShi QiYi HuDong WangLuoKeJi Ltd"
     },
     {
       "asn_number": 136180,
@@ -591,6 +583,10 @@
       "asn_name": "China Education and Research Network (CERNET)"
     },
     {
+      "asn_number": 24430,
+      "asn_name": "Jia No.8, North Lishi Road, Xicheng Dist.Beijing, China"
+    },
+    {
       "asn_number": 24424,
       "asn_name": "Beijing Gu Xiang Information Technology Co.,Ltd."
     },
@@ -609,6 +605,14 @@
     {
       "asn_number": 219210,
       "asn_name": "ZiMo Wang"
+    },
+    {
+      "asn_number": 218668,
+      "asn_name": "XU YINUO"
+    },
+    {
+      "asn_number": 211575,
+      "asn_name": "Rui Feng"
     },
     {
       "asn_number": 199392,
@@ -677,6 +681,10 @@
     {
       "asn_number": 137702,
       "asn_name": "Nanjing, Jiangsu Province, P.R.China."
+    },
+    {
+      "asn_number": 136250,
+      "asn_name": "ZhongShanShi QiYi HuDong WangLuoKeJi Ltd"
     },
     {
       "asn_number": 136198,
@@ -855,6 +863,10 @@
       "asn_name": "Dell (China) Co.,Ltd"
     },
     {
+      "asn_number": 38027,
+      "asn_name": "Information Center, Ministry of Sci and Tech"
+    },
+    {
       "asn_number": 37969,
       "asn_name": "Zhejiang WuLian Network Technology Co.,Ltd."
     },
@@ -865,10 +877,6 @@
     {
       "asn_number": 24547,
       "asn_name": "Hebei Mobile Communication Company Limited"
-    },
-    {
-      "asn_number": 24430,
-      "asn_name": "Jia No.8, North Lishi Road, Xicheng Dist.Beijing, China"
     },
     {
       "asn_number": 24427,
@@ -909,10 +917,6 @@
     {
       "asn_number": 213625,
       "asn_name": "Xuluo Chen"
-    },
-    {
-      "asn_number": 211575,
-      "asn_name": "Rui Feng"
     },
     {
       "asn_number": 209306,
@@ -1301,10 +1305,6 @@
     {
       "asn_number": 38367,
       "asn_name": "20/F.,Kuntai International Mansion,Buiding1 Yi No.12"
-    },
-    {
-      "asn_number": 38027,
-      "asn_name": "Information Center, Ministry of Sci and Tech"
     },
     {
       "asn_number": 37970,
