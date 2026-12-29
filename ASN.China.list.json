@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source_url": "https://bgp.he.net/country/CN",
-    "last_updated_utc": "2026-12-28 07:37:20",
+    "last_updated_utc": "2026-12-29 07:50:08",
     "script_info": "PowerShell Core script based on https://github.com/gftv13879/ASN-China.pwsh",
     "entry_count": 5277
   },
@@ -43,12 +43,12 @@
       "asn_name": "China Telecom Next Generation Carrier Network"
     },
     {
-      "asn_number": 209650,
-      "asn_name": "Wu Zhiyuan"
-    },
-    {
       "asn_number": 4808,
       "asn_name": "China Unicom Beijing Province Network"
+    },
+    {
+      "asn_number": 209650,
+      "asn_name": "Wu Zhiyuan"
     },
     {
       "asn_number": 139799,
@@ -151,16 +151,16 @@
       "asn_name": "BILIBILI HK LIMITED"
     },
     {
-      "asn_number": 137995,
-      "asn_name": "Shuangyu Communications Technology Co., Limited"
-    },
-    {
       "asn_number": 24490,
       "asn_name": "Trans-Eurasia Information Network (TEIN2) - SG"
     },
     {
       "asn_number": 23724,
       "asn_name": "IDC, China Telecommunications Corporation"
+    },
+    {
+      "asn_number": 137995,
+      "asn_name": "Shuangyu Communications Technology Co., Limited"
     },
     {
       "asn_number": 55990,
@@ -231,6 +231,10 @@
       "asn_name": "Trans-Eurasia Information Network (TEIN2) - North"
     },
     {
+      "asn_number": 218985,
+      "asn_name": "YU WANG"
+    },
+    {
       "asn_number": 212532,
       "asn_name": "XIAO YANG WEN RUI"
     },
@@ -253,10 +257,6 @@
     {
       "asn_number": 23911,
       "asn_name": "China Next Generation Internet Beijing IX"
-    },
-    {
-      "asn_number": 218985,
-      "asn_name": "YU WANG"
     },
     {
       "asn_number": 154648,
@@ -309,14 +309,6 @@
     {
       "asn_number": 23848,
       "asn_name": "Shenzhen Ping An Communication Technology Co.,Ltd"
-    },
-    {
-      "asn_number": 210352,
-      "asn_name": "Yijia Xu"
-    },
-    {
-      "asn_number": 204211,
-      "asn_name": "Hangzhou Yingyun Network Technology Co., Ltd."
     },
     {
       "asn_number": 17623,
@@ -377,6 +369,14 @@
     {
       "asn_number": 219289,
       "asn_name": "Jiang Songyang"
+    },
+    {
+      "asn_number": 210352,
+      "asn_name": "Yijia Xu"
+    },
+    {
+      "asn_number": 204211,
+      "asn_name": "Hangzhou Yingyun Network Technology Co., Ltd."
     },
     {
       "asn_number": 201674,
@@ -481,6 +481,10 @@
     {
       "asn_number": 140726,
       "asn_name": "UNICOM AnHui province network"
+    },
+    {
+      "asn_number": 139874,
+      "asn_name": "Wu'an Chihong Network Technology Co., Ltd."
     },
     {
       "asn_number": 139721,
@@ -621,10 +625,6 @@
     {
       "asn_number": 17429,
       "asn_name": "BEIJING GEHUA CATV NETWORK CO.LTD"
-    },
-    {
-      "asn_number": 155103,
-      "asn_name": "Hunan Moming Network Technology Co., Ltd."
     },
     {
       "asn_number": 151313,
@@ -815,10 +815,6 @@
       "asn_name": "Magna Automotive Technology and Service(Shanghai)Co.,Ltd"
     },
     {
-      "asn_number": 51928,
-      "asn_name": "SHIZHE XU"
-    },
-    {
       "asn_number": 4859,
       "asn_name": "The State Information Center of P.R.China"
     },
@@ -899,6 +895,10 @@
       "asn_name": "ZiMo Wang"
     },
     {
+      "asn_number": 218668,
+      "asn_name": "XU YINUO"
+    },
+    {
       "asn_number": 214899,
       "asn_name": "Ye Liliang"
     },
@@ -909,6 +909,10 @@
     {
       "asn_number": 213625,
       "asn_name": "Xuluo Chen"
+    },
+    {
+      "asn_number": 211843,
+      "asn_name": "Nanjing Tiankai Information Technology Co.Ltd."
     },
     {
       "asn_number": 211575,
@@ -951,6 +955,10 @@
       "asn_name": "ASN for TIANJIN Provincial Net of CT"
     },
     {
+      "asn_number": 155103,
+      "asn_name": "Hunan Moming Network Technology Co., Ltd."
+    },
+    {
       "asn_number": 154402,
       "asn_name": "Fredyun Network"
     },
@@ -969,10 +977,6 @@
     {
       "asn_number": 150166,
       "asn_name": "The New Development Bank"
-    },
-    {
-      "asn_number": 149511,
-      "asn_name": "Yamu Technologies Co., Ltd."
     },
     {
       "asn_number": 148981,
@@ -1025,10 +1029,6 @@
     {
       "asn_number": 140061,
       "asn_name": "Qinghai Telecom"
-    },
-    {
-      "asn_number": 139874,
-      "asn_name": "Wu'an Chihong Network Technology Co., Ltd."
     },
     {
       "asn_number": 139203,
@@ -1259,6 +1259,10 @@
       "asn_name": "Chinese Academy of Social Sciences"
     },
     {
+      "asn_number": 51928,
+      "asn_name": "SHIZHE XU"
+    },
+    {
       "asn_number": 4835,
       "asn_name": "China Telecom (Group)"
     },
@@ -1331,10 +1335,6 @@
       "asn_name": "Kaixiang Nie"
     },
     {
-      "asn_number": 218668,
-      "asn_name": "XU YINUO"
-    },
-    {
       "asn_number": 218515,
       "asn_name": "Shenfeng Chen"
     },
@@ -1355,10 +1355,6 @@
       "asn_name": "Bingxin Liu"
     },
     {
-      "asn_number": 211843,
-      "asn_name": "Nanjing Tiankai Information Technology Co.Ltd."
-    },
-    {
       "asn_number": 210041,
       "asn_name": "Licheng MAO"
     },
@@ -1373,10 +1369,6 @@
     {
       "asn_number": 203991,
       "asn_name": "Hainan Jinzhao Biotechnology Co. Ltd."
-    },
-    {
-      "asn_number": 203309,
-      "asn_name": "Liangyi Ma"
     },
     {
       "asn_number": 201944,
@@ -1447,10 +1439,6 @@
       "asn_name": "HSBC Software Development (Guangdong) Limited Shanghai Branch"
     },
     {
-      "asn_number": 151245,
-      "asn_name": "Shanghai Yuelungu Network Technology Co., Ltd"
-    },
-    {
       "asn_number": 151231,
       "asn_name": "GOOGLE CHINA INFOTECH OU"
     },
@@ -1473,6 +1461,10 @@
     {
       "asn_number": 149837,
       "asn_name": "China Telecom"
+    },
+    {
+      "asn_number": 149511,
+      "asn_name": "Yamu Technologies Co., Ltd."
     },
     {
       "asn_number": 149304,
@@ -2347,6 +2339,10 @@
       "asn_name": "Han Dai"
     },
     {
+      "asn_number": 203309,
+      "asn_name": "Liangyi Ma"
+    },
+    {
       "asn_number": 203236,
       "asn_name": "Mingyang Shen"
     },
@@ -2457,6 +2453,10 @@
     {
       "asn_number": 151253,
       "asn_name": "Beijing Sanwang Fusion Technology Co., Ltd"
+    },
+    {
+      "asn_number": 151245,
+      "asn_name": "Shanghai Yuelungu Network Technology Co., Ltd"
     },
     {
       "asn_number": 151243,
@@ -3164,7 +3164,7 @@
     },
     {
       "asn_number": 214759,
-      "asn_name": "LEKAI ZHAO"
+      "asn_name": "xTom OU"
     },
     {
       "asn_number": 214660,
