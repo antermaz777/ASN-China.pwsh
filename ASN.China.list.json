@@ -1,9 +1,9 @@
 {
   "metadata": {
     "source_url": "https://bgp.he.net/country/CN",
-    "last_updated_utc": "2026-12-30 07:30:38",
+    "last_updated_utc": "2026-12-31 07:34:53",
     "script_info": "PowerShell Core script based on https://github.com/gftv13879/ASN-China.pwsh",
-    "entry_count": 5277
+    "entry_count": 5278
   },
   "asns": [
     {
@@ -95,6 +95,10 @@
       "asn_name": "China Mobile communications corporation"
     },
     {
+      "asn_number": 4842,
+      "asn_name": "Tianhai InfoTech"
+    },
+    {
       "asn_number": 202782,
       "asn_name": "Yaoheng Digital (Shanghai) Technology Co., Ltd."
     },
@@ -123,10 +127,6 @@
       "asn_name": "Shanghai ruisu network technology co.,LTD"
     },
     {
-      "asn_number": 4842,
-      "asn_name": "Tianhai InfoTech"
-    },
-    {
       "asn_number": 9929,
       "asn_name": "China Netcom Backbone"
     },
@@ -139,12 +139,12 @@
       "asn_name": "Hangzhou Alibaba Advertising Co.,Ltd."
     },
     {
-      "asn_number": 213605,
-      "asn_name": "Haoran Liu"
-    },
-    {
       "asn_number": 45090,
       "asn_name": "Shenzhen Tencent Computer Systems Company Limited"
+    },
+    {
+      "asn_number": 213605,
+      "asn_name": "Haoran Liu"
     },
     {
       "asn_number": 140633,
@@ -195,6 +195,10 @@
       "asn_name": "Beijing Baidu Netcom Science and Technology Co., Ltd."
     },
     {
+      "asn_number": 204211,
+      "asn_name": "Hangzhou Yingyun Network Technology Co., Ltd."
+    },
+    {
       "asn_number": 58466,
       "asn_name": "CHINANET Guangdong province network"
     },
@@ -207,12 +211,12 @@
       "asn_name": "Beijing Kingsoft Cloud Internet Technology Co., Ltd"
     },
     {
-      "asn_number": 10212,
-      "asn_name": "China Enterprise ICT Solutions Limited"
-    },
-    {
       "asn_number": 24151,
       "asn_name": "China Internet Network Infomation Center"
+    },
+    {
+      "asn_number": 10212,
+      "asn_name": "China Enterprise ICT Solutions Limited"
     },
     {
       "asn_number": 24138,
@@ -311,10 +315,6 @@
       "asn_name": "Shenzhen Ping An Communication Technology Co.,Ltd"
     },
     {
-      "asn_number": 204211,
-      "asn_name": "Hangzhou Yingyun Network Technology Co., Ltd."
-    },
-    {
       "asn_number": 17623,
       "asn_name": "China Unicom Shenzen network"
     },
@@ -373,10 +373,6 @@
     {
       "asn_number": 219289,
       "asn_name": "Jiang Songyang"
-    },
-    {
-      "asn_number": 210352,
-      "asn_name": "Yijia Xu"
     },
     {
       "asn_number": 201674,
@@ -469,6 +465,10 @@
     {
       "asn_number": 37965,
       "asn_name": "Pacnet Business Solutions LTD"
+    },
+    {
+      "asn_number": 210352,
+      "asn_name": "Yijia Xu"
     },
     {
       "asn_number": 152672,
@@ -635,6 +635,10 @@
       "asn_name": "Pacific Insurance Technology Co., Ltd"
     },
     {
+      "asn_number": 146814,
+      "asn_name": "Hong Kong University of Science and Technology, Dongchung Town,"
+    },
+    {
       "asn_number": 142433,
       "asn_name": "DATAWAVE GLOBAL LLC"
     },
@@ -761,6 +765,10 @@
     {
       "asn_number": 63548,
       "asn_name": "LENOVO (BEIJING) Co.ltd"
+    },
+    {
+      "asn_number": 59077,
+      "asn_name": "Shanghai UCloud Information Technology Company Limited"
     },
     {
       "asn_number": 59073,
@@ -899,10 +907,6 @@
       "asn_name": "XU YINUO"
     },
     {
-      "asn_number": 218515,
-      "asn_name": "Shenfeng Chen"
-    },
-    {
       "asn_number": 214899,
       "asn_name": "Ye Liliang"
     },
@@ -971,6 +975,10 @@
       "asn_name": "Tenonet (Hangzhou) Co Ltd"
     },
     {
+      "asn_number": 153376,
+      "asn_name": "Jilin Province Brick Business Service Limited"
+    },
+    {
       "asn_number": 152092,
       "asn_name": "Henan Angran Cloud Computing Technology Co. Ltd"
     },
@@ -989,10 +997,6 @@
     {
       "asn_number": 146817,
       "asn_name": "Hubei Feixun Network Co., Ltd"
-    },
-    {
-      "asn_number": 146814,
-      "asn_name": "Hong Kong University of Science and Technology, Dongchung Town,"
     },
     {
       "asn_number": 146812,
@@ -1183,10 +1187,6 @@
       "asn_name": "China Novartis Institutes for Bio-Medical Research Co., Ltd."
     },
     {
-      "asn_number": 59077,
-      "asn_name": "Shanghai UCloud Information Technology Company Limited"
-    },
-    {
       "asn_number": 59049,
       "asn_name": "Wal-mart (China) Investment Co., Ltd."
     },
@@ -1339,6 +1339,10 @@
       "asn_name": "Kaixiang Nie"
     },
     {
+      "asn_number": 218515,
+      "asn_name": "Shenfeng Chen"
+    },
+    {
       "asn_number": 216224,
       "asn_name": "Tianjin Tianzhan Technology Co., Ltd."
     },
@@ -1369,6 +1373,10 @@
     {
       "asn_number": 203991,
       "asn_name": "Hainan Jinzhao Biotechnology Co. Ltd."
+    },
+    {
+      "asn_number": 203309,
+      "asn_name": "Liangyi Ma"
     },
     {
       "asn_number": 201944,
@@ -1409,10 +1417,6 @@
     {
       "asn_number": 153726,
       "asn_name": "Shanghai Huiduan Technology Co., LTD."
-    },
-    {
-      "asn_number": 153376,
-      "asn_name": "Jilin Province Brick Business Service Limited"
     },
     {
       "asn_number": 152920,
@@ -2343,10 +2347,6 @@
       "asn_name": "Han Dai"
     },
     {
-      "asn_number": 203309,
-      "asn_name": "Liangyi Ma"
-    },
-    {
       "asn_number": 203236,
       "asn_name": "Mingyang Shen"
     },
@@ -3100,6 +3100,10 @@
     },
     {
       "asn_number": 217694,
+      "asn_name": ""
+    },
+    {
+      "asn_number": 217679,
       "asn_name": ""
     },
     {
